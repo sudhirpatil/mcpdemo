@@ -72,3 +72,4 @@ The MCP configuration is stored in `browser_mcp.json` and includes settings for 
 ## License
 
 This project is for demonstration purposes.
+# mcpdemo
